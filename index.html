@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Dom Cafetero | Cafeteria em Teresina</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--mad:#2a1a12;--ver:#c4361f;--ver2:#ff8a6b;--barro:#c9733f;--alf:#a9c46a;--cre:#f6ecdc;--tx:#2a1a12;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 Manrope,sans-serif;color:var(--tx);background:var(--cre);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Bagel Fat One",sans-serif;font-weight:400;line-height:1.05}
+.w{padding:84px var(--m);max-width:1180px;margin:0 auto}
+.dark{background:var(--mad);color:var(--cre)}
+.lab{display:block;font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ver);margin-bottom:14px}
+.dark .lab{color:var(--ver2)}
+h2{font-size:clamp(34px,8vw,60px);margin-bottom:34px}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--ver);color:#fff;font-weight:800;text-decoration:none;border-radius:4px;box-shadow:4px 4px 0 var(--mad)}
+.dark .bt{box-shadow:4px 4px 0 var(--ver2)}
+.topo{display:grid;grid-template-columns:minmax(0,1fr);background:var(--mad);color:var(--cre)}
+.topo .foto{order:-1;aspect-ratio:1/1;overflow:hidden}.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:44px var(--m) 70px;border-top:10px solid var(--ver)}
+.topo h1{font-size:clamp(46px,13vw,104px);margin-bottom:22px}.topo h1 span{color:var(--ver2)}
+.topo p{max-width:30em;margin-bottom:30px;font-size:19px}
+.faixa{background:var(--alf);color:var(--mad);text-align:center;padding:26px var(--m);font-weight:800;font-size:19px}
+.faixa b{font-family:"Bagel Fat One";font-weight:400;font-size:34px;margin-right:8px}
+.vit{display:grid;grid-template-columns:minmax(0,1fr);gap:46px}
+.card{background:#fff;box-shadow:8px 8px 0 var(--barro);display:flex;flex-direction:column;min-width:0}
+.card .pic img{width:100%;aspect-ratio:6/5;object-fit:cover}
+.ct{padding:24px 24px 30px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.num{font-weight:800;color:var(--ver);font-size:14px;letter-spacing:.14em}
+.ct h3{font-size:32px}.ct p{color:#4b372c}
+.casa{background:var(--ver);color:#fff}.casa .w{padding:96px var(--m)}
+.casa p.fr{font-family:"Bagel Fat One";font-size:clamp(30px,7vw,56px);line-height:1.12;max-width:20em}
+.casa p.s{margin-top:26px;font-size:18px;max-width:34em}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gal figure img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.dep{display:grid;gap:22px}
+blockquote{background:var(--cre);color:var(--tx);padding:28px;border-left:8px solid var(--ver)}
+blockquote p{font-size:18px}blockquote footer{margin-top:16px;font-weight:800;font-size:14px;color:#9a2a16}
+form[data-pedido]{background:#fff;padding:28px;box-shadow:8px 8px 0 var(--barro);display:grid;gap:18px;max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px}legend{font-family:"Bagel Fat One";font-size:28px;margin-bottom:12px}
+form label:has(input[type=checkbox]){display:flex;align-items:center;padding:0 18px;border:2px solid var(--mad);background:var(--cre);font-weight:600}
+form label:has(input[type=checkbox]:checked){background:var(--ver);border-color:var(--ver);color:#fff}
+form label:has(:focus-visible){outline:3px solid var(--mad);outline-offset:2px}
+input[type=text]{border:2px solid var(--mad);padding:0 14px;font-family:inherit;background:#fff;color:var(--tx)}
+[data-msg]{background:var(--cre);padding:14px;font-size:15px}
+details{border-bottom:2px solid var(--mad)}summary{font-weight:800;font-size:19px;padding:10px 0}details p{padding:0 0 22px;max-width:36em}
+.hor{display:grid;gap:40px}.hor ul{list-style:none;padding:0}.hor li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(246,236,220,.25)}
+.hor address{font-style:normal;font-size:20px;margin-bottom:24px}
+footer.rod{background:#170e09;color:#e7d9c4;text-align:center;padding:36px var(--m) 130px;font-size:15px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .3s}.fixo.on{transform:none}.fixo .bt{width:100%}
+@media(min-width:900px){
+.topo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}.topo .foto{order:2;aspect-ratio:auto}
+.topo .tx{border-top:0;border-left:0;padding:100px 60px;align-self:center}
+.vit{grid-template-columns:repeat(6,minmax(0,1fr))}.card{grid-column:span 2}.card:nth-child(-n+2){grid-column:span 3}
+.gal{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.dep{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hor{grid-template-columns:1fr 1fr}.fixo{display:none}.w{padding:110px 40px}.topo .tx{padding-left:max(40px,calc((100vw - 1180px)/2))}}
+</style></head><body>
+<header class="topo"><div class="foto"><img src="img/topo.jpg" alt="Croissant sanduíche na chapa com alface e tomate" width="1100" height="1060" fetchpriority="high"></div>
+<div class="tx"><span class="lab" data-abre="0">Cafeteria em Teresina</span><h1 data-abre="1">Dom <span>Cafetero</span></h1>
+<p data-abre="2">Croissant sanduíche, cappuccino, red velvet, pão na chapa e torta de chocolate. Escolha o que vai hoje e peça pelo WhatsApp.</p>
+<div data-abre="3" data-cta-topo><a data-btn class="bt" href="https://wa.me/5586981585308?text=Oi%2C%20Dom%20Cafetero%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></div></header>
+<div class="faixa"><b>4,6</b> nota no Google, com 182 avaliações</div>
+<section class="w" id="vitrine"><span class="lab">O que tem na mesa</span><h2>Cinco pedidos para começar</h2><div class="vit"><article class="card" data-entra="foto"><div class="pic"><img src="img/croissant.jpg" alt="Croissant sanduíche" loading="lazy" width="1200" height="1000"></div>
+<div class="ct"><span class="num">01</span><h3>Croissant sanduíche</h3><p>Croissant na chapa com alface e tomate, servido no prato.</p><a data-btn class="bt" href="https://wa.me/5586981585308?text=Oi%2C%20Dom%20Cafetero%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Croissant%20sandu%C3%ADche.%20Qual%20o%20valor%20e%20como%20fa%C3%A7o%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/cappuccino.jpg" alt="Cappuccino" loading="lazy" width="1200" height="1000"></div>
+<div class="ct"><span class="num">02</span><h3>Cappuccino</h3><p>Com desenho na espuma, na xícara vermelha da casa.</p><a data-btn class="bt" href="https://wa.me/5586981585308?text=Oi%2C%20Dom%20Cafetero%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Cappuccino.%20Qual%20o%20valor%20e%20como%20fa%C3%A7o%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/redvelvet.jpg" alt="Red velvet" loading="lazy" width="1200" height="1000"></div>
+<div class="ct"><span class="num">03</span><h3>Red velvet</h3><p>Fatia com cobertura de creme e farelo vermelho por cima.</p><a data-btn class="bt" href="https://wa.me/5586981585308?text=Oi%2C%20Dom%20Cafetero%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Red%20velvet.%20Qual%20o%20valor%20e%20como%20fa%C3%A7o%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/pao.jpg" alt="Pão na chapa" loading="lazy" width="1200" height="1000"></div>
+<div class="ct"><span class="num">04</span><h3>Pão na chapa</h3><p>Marcado na chapa, com queijo ralado e um potinho ao lado.</p><a data-btn class="bt" href="https://wa.me/5586981585308?text=Oi%2C%20Dom%20Cafetero%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20P%C3%A3o%20na%20chapa.%20Qual%20o%20valor%20e%20como%20fa%C3%A7o%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/torta.jpg" alt="Torta de chocolate" loading="lazy" width="1200" height="1000"></div>
+<div class="ct"><span class="num">05</span><h3>Torta de chocolate</h3><p>Cobertura de chocolate com bolinhas crocantes por cima.</p><a data-btn class="bt" href="https://wa.me/5586981585308?text=Oi%2C%20Dom%20Cafetero%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Torta%20de%20chocolate.%20Qual%20o%20valor%20e%20como%20fa%C3%A7o%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+</div></section>
+<section class="casa"><div class="w"><span class="lab" style="color:#ffd9cc">A casa</span><p class="fr" data-palavras>Cafezinho feito na hora, mesa de madeira e prato de barro. Entra, senta e pede.</p><p class="s">Fica na R. Sen. Joaquim Píres, 1840, no Ininga, em Teresina.</p></div></section>
+<section class="w"><span class="lab">Da nossa mesa</span><h2>Olha o que sai da cozinha</h2><div class="gal"><figure data-entra="foto"><div class="pic"><img src="img/g-cap.jpg" alt="Cappuccino com desenho na espuma" loading="lazy" width="800" height="800"></div></figure><figure data-entra="foto"><div class="pic"><img src="img/g-red.jpg" alt="Red velvet com cobertura de creme" loading="lazy" width="800" height="800"></div></figure><figure data-entra="foto"><div class="pic"><img src="img/g-cafe.jpg" alt="Café servido em xícara preta" loading="lazy" width="800" height="800"></div></figure><figure data-entra="foto"><div class="pic"><img src="img/g-alface.jpg" alt="Detalhe do croissant com alface" loading="lazy" width="800" height="800"></div></figure><figure data-entra="foto"><div class="pic"><img src="img/g-agua.jpg" alt="Taça de água ao lado da torta" loading="lazy" width="800" height="800"></div></figure><figure data-entra="foto"><div class="pic"><img src="img/g-mesa.jpg" alt="Fatia de red velvet na mesa" loading="lazy" width="800" height="800"></div></figure></div></section>
+<section class="dark"><div class="w"><span class="lab">Quem já veio</span><h2>Quem deu 5 estrelas</h2><div class="dep"><blockquote data-entra="sobe"><p>Se eu soubesse desse lugar já teria vindo antes. Experimentei um bolo de carne sol que eu nunca tinha experimentado na vida. Cafezinho feito na hora, atendimento e ambiente excepcionais. Fora que achei que sairia mais caro. Valeu apena. Concerteza voltarei mais vezes.</p><footer>Faraday F., no Google · 5 estrelas</footer></blockquote><blockquote data-entra="sobe"><p>Um dos melhores bolos de chocolates que eu já comi, molhadinho e com sabor. O bolinho de goma com carne de sol, trouxe um sabor de infância, ativou uma memória gustativa.<br>O atendimento é bom, local limpo, organizado e música boa. Tem uma cartela de cafés especiais, amei!</p><footer>Larissa C., no Google · 5 estrelas</footer></blockquote><blockquote data-entra="sobe"><p>Lugar bem aconchegante, comida muito saborosa , tudo feito com muito detalhes, local tranquilo.</p><footer>Rafael F., no Google · 5 estrelas</footer></blockquote></div></div></section>
+<section class="w" id="pedido"><span class="lab">Monte o pedido</span><h2>O que vai hoje?</h2>
+<form data-pedido="5586981585308" data-oi="Oi, Dom Cafetero! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor?">
+<fieldset><legend>Marque o que quer</legend><label><input type="checkbox" value="croissant sanduíche" checked>croissant sanduíche</label><label><input type="checkbox" value="cappuccino">cappuccino</label><label><input type="checkbox" value="red velvet">red velvet</label><label><input type="checkbox" value="pão na chapa">pão na chapa</label><label><input type="checkbox" value="torta de chocolate">torta de chocolate</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Dom Cafetero! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5586981585308" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="w" style="padding-top:0"><span class="lab">Dúvidas</span><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer no monte o pedido e envie. A mensagem já vai pronta para o WhatsApp da casa.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Abre de segunda a sexta e no domingo, das 15h às 21h. No sábado, fechado.</p></details>
+<details><summary>Dá para ir aí?</summary><p>Dá sim: R. Sen. Joaquim Píres, 1840, Ininga, Teresina.</p></details></section>
+<section class="dark" id="horario"><div class="w hor"><div><span class="lab">Onde e quando</span><h2>Vem tomar um café</h2><address>R. Sen. Joaquim Píres, 1840<br>Ininga, Teresina - PI, 64049-590</address><a data-btn class="bt" href="https://wa.me/5586981585308?text=Oi%2C%20Dom%20Cafetero%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+<ul><li><span>Segunda a sexta</span><span>15h às 21h</span></li><li><span>Sábado</span><span>Fechado</span></li><li><span>Domingo</span><span>15h às 21h</span></li></ul></div></section>
+<footer class="rod">Dom Cafetero · Teresina, PI</footer>
+<div class="fixo" id="fixo"><a data-btn class="bt" href="https://wa.me/5586981585308?text=Oi%2C%20Dom%20Cafetero%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener("scroll",()=>document.getElementById("fixo").classList.toggle("on",scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
